@@ -21,7 +21,7 @@
   * Get the **INTERNAL IP Address** (Note: This is NOT the public IP address.)
   * Enable metallb and assign the internal IP as the assigned range: `microk8s enable metallb`
   * Your IP will be the internal IP followed by `/32`
-  * Here’s an example output:
+  * Here’s an example output:    
 `# microk8s enable metallb`   
 `Infer repository core for addon metallb`    
 `Enabling MetalLB`   
