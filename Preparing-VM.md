@@ -26,7 +26,7 @@
 `Infer repository core for addon metallb`    
 `Enabling MetalLB`   
 `Enter each IP address range delimited by comma (e.g. '10.64.140.43-10.64.140.49,192.168.0.105-192.168.0.111'):10.0.0.4/32`
-* Use Generic kubctl for Microk8s:   
+* **Use Generic kubctl for Microk8s:**   
   * Install kubectl: `sudo snap install kubectl --classic`   
   * Install helm: `sudo snap install helm --classic`   
   * Configure the local cluster: `microk8s config >  ~/.kube/config`  
